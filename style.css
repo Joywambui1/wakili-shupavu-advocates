@@ -1,0 +1,130 @@
+:root {
+  --espresso: #231715;       
+  --burgundy: #5e2129;        
+  --burgundy-soft: #7a2e38;   
+  --blush: #e8c5c8;           
+  --blush-tint: #f7ecec;      
+  --cream: #faf6f3;           
+  --mocha-text: #4a3b38;      
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--mocha-text);
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+p, li, a, span, button, input, select, textarea {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+ 
+.top-bar {
+  background-color: var(--espresso);
+  border-bottom: 1px solid rgba(232, 197, 200, 0.2);
+}
+
+.navbar-aesthetic {
+  background-color: var(--burgundy) !important;
+}
+
+.stats-bar,
+.cta-box,
+.footer-aesthetic {
+  background-color: var(--espresso) !important;
+}
+
+.page-banner {
+  background: linear-gradient(135deg, var(--espresso), var(--burgundy));
+}
+
+.text-blush {
+  color: var(--blush) !important;
+}
+
+.text-burgundy {
+  color: var(--burgundy) !important;
+}
+
+.bg-blush-tint {
+  background-color: var(--blush-tint) !important;
+}
+
+.badge-blush {
+  background-color: var(--blush);
+  color: var(--espresso);
+  font-weight: 600;
+}
+
+.btn-blush {
+  background-color: var(--blush);
+  border-color: var(--blush);
+  color: var(--espresso);
+  font-weight: 600;
+}
+
+.btn-blush:hover {
+  background-color: #dfb2b6;
+  border-color: #dfb2b6;
+  color: var(--espresso);
+}
+
+.btn-burgundy {
+  background-color: var(--burgundy);
+  border-color: var(--burgundy);
+  color: #ffffff;
+}
+
+.btn-burgundy:hover {
+  background-color: var(--burgundy-soft);
+  border-color: var(--burgundy-soft);
+  color: #ffffff;
+}
+
+.border-blush {
+  border-color: var(--burgundy) !important;
+}
+
+.hero-slide {
+  height: 540px;
+  background-size: cover;
+  background-position: center;
+}
+
+.slide-1 {
+  background-image: linear-gradient(rgba(35, 23, 21, 0.76), rgba(94, 33, 41, 0.72)),
+    url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1400&q=80");
+}
+
+.slide-2 {
+  background-image: linear-gradient(rgba(35, 23, 21, 0.76), rgba(94, 33, 41, 0.72)),
+    url("https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1400&q=80");
+}
+
+.slide-3 {
+  background-image: linear-gradient(rgba(35, 23, 21, 0.76), rgba(94, 33, 41, 0.72)),
+    url("https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80");
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(35, 23, 21, 0.08) !important;
+}
+/* Custom Burgundy & Blush Accordion Styling */
+.accordion-button:not(.collapsed) {
+  background-color: var(--blush-tint);
+  color: var(--burgundy);
+  font-weight: 600;
+  box-shadow: none;
+}
+
+.accordion-button:focus {
+  border-color: var(--blush);
+  box-shadow: 0 0 0 0.2rem rgba(94, 33, 41, 0.15);
+}
