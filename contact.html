@@ -109,133 +109,99 @@
     </div>
   </section>
 
-  <!-- SECTION 3: CONSULTATION FORM + INTERACTIVE LOCATION MAP  -->
-  <section class="bg-blush-tint py-5">
-    <div class="container">
-      <div class="row g-5 align-items-start">
-        <!-- Left Column: Consultation Form -->
-        <div class="col-lg-7">
-          <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm">
-            <span class="text-uppercase text-burgundy fw-bold small">Schedule an Appointment</span>
-            <h2 class="fw-bold mt-1 mb-3">Request a Legal Consultation</h2>
-            <p class="text-muted small mb-4">Fill in the details below and our office administrator will confirm your appointment slot.</p>
+  <!-- SECTION 3:  APPOINTMENT FORM + MAP  -->
+  <section class="py-5">
+  <div class="container">
+    <div class="row g-4">
 
-            <!-- Confirmation Message Box (Hidden until form is submitted) -->
-            <div id="formAlert" class="alert d-none rounded-3" role="alert" style="background-color: var(--blush-tint); border-left: 4px solid var(--burgundy); color: var(--espresso);">
-              <strong><i class="bi bi-check-circle-fill text-burgundy me-1"></i> Inquiry Received!</strong>
-              Thank you for contacting Wakili Shupavu Advocates. Our chambers desk will reach out shortly to confirm your consultation.
-            </div>
+      <!-- Schedule an Appointment Form -->
+      <div class="col-12">
+        <div class="card border-0 shadow-sm p-4 p-md-5" style="background-color: #faf6f3; border-radius: 12px;">
+          <h3 class="mb-2" style="color: #5e2129; font-weight: 600;">Schedule an Appointment</h3>
+          <p class="mb-4" style="color: #4a3b38;">
+            Request a confidential consultation with our chambers in Upper Hill, Nairobi. Our desk will respond within one business day to confirm your slot.
+          </p>
 
-            <form id="consultationForm">
-              <div class="row g-3">
-                <div class="col-md-6">
-                  <label for="fullName" class="form-label small fw-semibold">Full Name *</label>
-                  <input type="text" class="form-control" id="fullName" placeholder="e.g. Wanjiku Kamau" required />
-                </div>
-
-                <div class="col-md-6">
-                  <label for="phoneNumber" class="form-label small fw-semibold">Phone Number *</label>
-                  <input type="tel" class="form-control" id="phoneNumber" placeholder="e.g. +254 712 345 678" required />
-                </div>
-
-                <div class="col-md-6">
-                  <label for="emailAddress" class="form-label small fw-semibold">Email Address *</label>
-                  <input type="email" class="form-control" id="emailAddress" placeholder="name@example.com" required />
-                </div>
-
-                <div class="col-md-6">
-                  <label for="practiceArea" class="form-label small fw-semibold">Practice Area *</label>
-                  <select class="form-select" id="practiceArea" required>
-                    <option value="" selected disabled>Select an area...</option>
-                    <option value="corporate">Corporate &amp; Commercial Law</option>
-                    <option value="property">Property &amp; Conveyancing</option>
-                    <option value="litigation">Civil &amp; Commercial Litigation</option>
-                    <option value="family">Family &amp; Succession Law</option>
-                    <option value="labour">Employment &amp; Labour Relations</option>
-                    <option value="adr">Alternative Dispute Resolution</option>
-                  </select>
-                </div>
-
-                <div class="col-12">
-                  <label class="form-label small fw-semibold d-block">Preferred Consultation Mode</label>
-                  <div class="form-check form-check-inline">
-                    <input class="form-check-input" type="radio" name="consultMode" id="modeOffice" value="in-person" checked />
-                    <label class="form-check-label small" for="modeOffice">In-Person (Upper Hill Chambers)</label>
-                  </div>
-                  <div class="form-check form-check-inline">
-                    <input class="form-check-input" type="radio" name="consultMode" id="modeVirtual" value="virtual" />
-                    <label class="form-check-label small" for="modeVirtual">Virtual (Video / Phone Call)</label>
-                  </div>
-                </div>
-
-                <div class="col-12">
-                  <label for="caseSummary" class="form-label small fw-semibold">Brief Summary of Your Matter *</label>
-                  <textarea class="form-control" id="caseSummary" rows="4" placeholder="Briefly describe how our advocates can assist you..." required></textarea>
-                </div>
-
-                <div class="col-12">
-                  <div class="form-check">
-                    <input class="form-check-input" type="checkbox" id="privacyConsent" required />
-                    <label class="form-check-label small text-muted" for="privacyConsent">
-                      I understand that submitting this form initiates a consultation request and does not by itself create an advocate-client retainer until confirmed.
-                    </label>
-                  </div>
-                </div>
-
-                <div class="col-12 pt-2">
-                  <button type="submit" class="btn btn-burgundy btn-lg w-100">
-                    Submit Consultation Request
-                  </button>
-                </div>
+          <form action="#" method="POST">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="fullName" class="form-label" style="color: #231715;">Full Name</label>
+                <input type="text" class="form-control" id="fullName" placeholder="e.g. Jane Doe" required>
               </div>
-            </form>
-          </div>
+              <div class="col-md-6">
+                <label for="emailAddress" class="form-label" style="color: #231715;">Email Address</label>
+                <input type="email" class="form-control" id="emailAddress" placeholder="you@example.com" required>
+              </div>
+              <div class="col-md-6">
+                <label for="phoneNumber" class="form-label" style="color: #231715;">Phone Number</label>
+                <input type="tel" class="form-control" id="phoneNumber" placeholder="+254 700 000 000" required>
+              </div>
+              <div class="col-md-6">
+                <label for="practiceArea" class="form-label" style="color: #231715;">Matter Category</label>
+                <select class="form-select" id="practiceArea" required>
+                  <option value="" selected disabled>Select a practice area...</option>
+                  <option value="corporate">Corporate & Commercial Law</option>
+                  <option value="conveyancing">Conveyancing & Real Estate</option>
+                  <option value="dispute">Dispute Resolution</option>
+                  <option value="family">Family & Succession Law</option>
+                  <option value="employment">Employment & Labour</option>
+                  <option value="tax">Tax Advisory</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label for="preferredDate" class="form-label" style="color: #231715;">Preferred Date</label>
+                <input type="date" class="form-control" id="preferredDate" required>
+              </div>
+              <div class="col-md-6">
+                <label for="consultationFormat" class="form-label" style="color: #231715;">Consultation Format</label>
+                <select class="form-select" id="consultationFormat">
+                  <option value="in-person">In-Person (Upper Hill Chambers)</option>
+                  <option value="virtual">Virtual (Video Conference)</option>
+                  <option value="telephone">Telephone Briefing</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="briefSummary" class="form-label" style="color: #231715;">Brief Summary of Matter</label>
+                <textarea class="form-control" id="briefSummary" rows="4" placeholder="Provide a brief overview without sharing confidential documents..." required></textarea>
+              </div>
+              <div class="col-12 mt-3">
+                <button type="submit" class="btn px-4 py-2 text-white" style="background-color: #5e2129; border-radius: 6px;">
+                  Request Consultation
+                </button>
+              </div>
+            </div>
+          </form>
         </div>
+      </div>
 
-        <!-- Right Column: Location Map & Chambers Details -->
-        <!-- <div class="col-lg-5">
-          <div class="bg-white p-3 rounded-4 shadow-sm mb-4">
-            <div class="ratio ratio-4x3 rounded-3 overflow-hidden">
-              <iframe
-                src="https://www.google.com/maps?q=Upper+Hill,+Nairobi,+Kenya&output=embed"
-                title="Wakili Shupavu Advocates Location in Upper Hill, Nairobi"
-                style="border: 0;"
-                allowfullscreen=""
-                loading="lazy"
-              ></iframe>
-            </div>
-            <div class="p-3">
-              <h3 class="h6 fw-bold text-burgundy mb-1">Upper Hill Chambers</h3>
-              <p class="small text-muted mb-2">4th Floor, Mara Chambers, Upper Hill, Nairobi, Kenya</p>
-              <a href="https://maps.google.com/?q=Upper+Hill+Nairobi" target="_blank" rel="noopener" class="btn btn-blush btn-sm">
-                <i class="bi bi-compass-fill me-1"></i> Get Directions
-              </a>
-            </div>
+      <!-- Full-Width Location Map -->
+      <div class="col-12 mt-4">
+        <div class="card border-0 shadow-sm overflow-hidden" style="border-radius: 12px;">
+          <div class="p-3 px-4" style="background-color: #231715; color: #faf6f3;">
+            <h5 class="mb-0" style="font-size: 1rem;">
+              <i class="bi bi-geo-alt-fill me-2" style="color: #e8c5c8;"></i>Find Our Chambers — Upper Hill, Nairobi
+            </h5>
           </div>
-
-          <div class="cta-box text-white p-4 rounded-4 shadow-sm">
-            <h3 class="h5 fw-bold text-blush mb-3"></i>Chambers Hours</h3>
-            <ul class="list-unstyled small mb-0">
-              <li class="d-flex justify-content-between py-1 border-bottom border-secondary">
-                <span>Monday – Friday</span>
-                <span class="text-blush">8:00 AM – 5:00 PM</span>
-              </li>
-              <li class="d-flex justify-content-between py-1 border-bottom border-secondary">
-                <span>Saturday</span>
-                <span class="text-blush">By Appointment Only</span>
-              </li>
-              <li class="d-flex justify-content-between pt-1">
-                <span>Sunday &amp; Public Holidays</span>
-                <span class="opacity-75">Closed</span>
-              </li>
-            </ul>
+          <div style="width: 100%; height: 420px;">
+            <iframe
+              src="https://www.google.com/maps?q=Upper+Hill,+Nairobi,+Kenya&output=embed"
+              width="100%"
+              height="100%"
+              style="border: 0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Wakili Shupavu Advocates - Upper Hill, Nairobi Map">
+            </iframe>
           </div>
         </div>
       </div>
-    </div>
-  </section> -->
 
-  <!-- FOOTER -->
+    </div>
+  </div>
+</section> 
+  
+<!-- FOOTER -->
   <footer class="footer-aesthetic text-light pt-5 pb-3">
     <div class="container">
       <div class="row g-4 pb-4 border-bottom border-secondary">
